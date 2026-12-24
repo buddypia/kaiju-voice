@@ -1,5 +1,7 @@
 # Gemini 3 Agentic SWE Pipeline (KAIJU-VOICE Architecture) 🦖
 
+> **Note:** The `.agents/` directory described below is not included in this repository. This document is kept as a record of how the project was built.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Model: Gemini 3](https://img.shields.io/badge/Model-Gemini%203%20Pro%2FFlash-blue)](https://deepmind.google/technologies/gemini/)
 
